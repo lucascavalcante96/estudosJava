@@ -3,7 +3,7 @@ package EstruturaSequencial;
 import java.util.Locale;
 import java.util.Scanner;
 
-public class Ex05 {
+public class Ex005 {
     public static void main(String[] args) {
         Locale.setDefault(Locale.US);
         Scanner sc = new Scanner(System.in);
