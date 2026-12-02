@@ -1,7 +1,9 @@
 package EstruturaRepeticao;
 
 import java.util.Scanner;
-
+/*
+Faça um programa que leia 5 números e informe a soma e a média dos números.
+ */
 public class Ex005 {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
