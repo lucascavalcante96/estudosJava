@@ -10,10 +10,13 @@ public class Ex008 {
         int num1 = input.nextInt();
         System.out.print("Digite outro número: ");
         int num2 = input.nextInt();
+        int soma = 0;
 
-        for (int i = num1; i < num2 - 1; i++) {
-            System.out.println(i + 1);
-
+        for (int i = num1+1; i < num2; i++) {
+            System.out.println(i);
+            soma += i;
         }
+
+        System.out.printf("A soma dos números entre %d e %d é %d\n", num1, num2, soma);
     }
 }
