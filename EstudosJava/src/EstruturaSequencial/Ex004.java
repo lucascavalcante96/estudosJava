@@ -2,7 +2,9 @@ package EstruturaSequencial;
 
 import java.util.Locale;
 import java.util.Scanner;
-
+/*
+Faça um programa que converta metros para centímetros:
+ */
 public class Ex004 {
     public static void main(String[] args) {
         Locale.setDefault(Locale.US);

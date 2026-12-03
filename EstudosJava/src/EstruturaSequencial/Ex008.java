@@ -2,6 +2,10 @@ package EstruturaSequencial;
 
 import java.util.Locale;
 import java.util.Scanner;
+/*
+Faça um programa que peça a temperatura em graus Fahrenheit, transforme e mostre a temperatura em graus Celsius.
+C = 5 * ((F-32) / 9).
+ */
 
 public class Ex008 {
     public static void main(String[] args) {

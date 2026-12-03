@@ -2,6 +2,9 @@ package EstruturaSequencial;
 
 import java.util.Locale;
 import java.util.Scanner;
+/*
+Faça um programa que peça as 4 notas bimestrais e mostre a média.
+ */
 
 public class Ex003 {
     public static void main(String[] args) {

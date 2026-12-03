@@ -2,6 +2,9 @@ package EstruturaSequencial;
 
 import java.util.Locale;
 import java.util.Scanner;
+/*
+Faça um programa que peça o raio de um círculo, calcule e mostre sua área:
+ */
 
 public class Ex005 {
     public static void main(String[] args) {

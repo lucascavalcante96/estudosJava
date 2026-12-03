@@ -2,7 +2,10 @@ package EstruturaSequencial;
 
 import java.util.Locale;
 import java.util.Scanner;
-
+/*
+Faça um programa que pergunte quanto você ganha por hora e o número de
+horas trabalhadas no mês. Calcule e mostre o total do seu salário no referido mês.
+ */
 public class Ex007 {
     public static void main(String[] args) {
         Locale.setDefault(Locale.US);
