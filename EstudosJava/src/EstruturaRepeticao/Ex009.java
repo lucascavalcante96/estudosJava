@@ -26,5 +26,6 @@ public class Ex009 {
             System.out.printf("%d X %d = %d\n", numero, contador, resultado);
         }
         sc.close();
+
     }
 }
